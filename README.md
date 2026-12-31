@@ -26,7 +26,7 @@ A redesigned web and mobile interface concept for the **Bangladesh NID Applicati
 * **Plain Bengali Copy:** Simplified explanations for existing NID holders, new applicants, and card downloads.
 * **Responsive Layouts:** Designed for both desktop and mobile viewports.
 
-## 🌈 Color Palette (Approximate from Exports)
+## 🌈 Color Palette 
 * **Deep Forest Green (Primary / Dark):** `#063B2C` — Hero banner, footer, buttons (`আবেদন করুন`, `লগইন`), icons & borders
 * **Bangladesh Red (Accent / Alert):** `#C91F26` — Hero map circle, `অ্যাকাউন্ট নেই?` card
 * **Dark Maroon (Top Banner):** `#7A1216` — Dismissible top announcement bar (Home)
