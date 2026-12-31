@@ -5,7 +5,7 @@ A design contest by Government of the People's Republic of Bangladesh  ·  Aspir
 
 A redesigned web and mobile interface concept for the **Bangladesh NID Application System (জাতীয় পরিচয়পত্র আবেদন ব্যবস্থা)** under the Bangladesh Election Commission (বাংলাদেশ নির্বাচন কমিশন). The design focuses on Bengali readability, plain-language guidance, and built-in accessibility features such as audio page playback .
 
-> **Note:** Exact color tokens, typography scales, spacing grids, and Figma frame URLs are marked as placeholders below. 
+
 ---
 ## 🎨 Figma Source &  File 
 
